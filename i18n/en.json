@@ -1,6 +1,6 @@
 {
   "panel.title": "ASTRA 2.0",
-  "panel.meta.connected": "astrad live · SEED-SAC %1",
+  "panel.meta.connected": "astrad live · %1",
   "panel.meta.offline": "astrad offline",
   "panel.openApp": "Open ASTRA",
   "panel.openAppHint": "Launch the full ASTRA 2.0 glass console",

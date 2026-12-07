@@ -12,6 +12,7 @@ Panel {
   moduleName: "jarohull.astra"
   ipcTarget: "jarohull.astra"
   manageIpc: false
+  property string fixedEdge: "center"
 
   readonly property color foreground: bar ? bar.foreground : Commons.Color.foreground
   readonly property color urgent: bar ? bar.urgent : Commons.Color.urgent
@@ -394,8 +395,8 @@ Panel {
     open: root.opened
     centerOnBar: root.centredOnBar
     focusTarget: keyCatcher
-    contentWidth: panel.fittedContentWidth(Style.space(388))
-    contentHeight: panel.fittedContentHeight(column.implicitHeight, Style.space(620))
+    contentWidth: panel.fittedContentWidth(Style.space(410))
+    contentHeight: panel.fittedContentHeight(column.implicitHeight, Style.space(760))
 
     PanelKeyCatcher {
       id: keyCatcher
@@ -424,7 +425,7 @@ Panel {
         Column {
           id: column
           width: panelFlick.width
-          spacing: Style.space(12)
+          spacing: Style.space(10)
 
           // ---- Hero Header ----
           PanelHero {

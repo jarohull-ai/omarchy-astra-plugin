@@ -1,7 +1,7 @@
 .pragma library
 
 var MAX_LINE_LENGTH = 131072
-var MAX_PROCESSES = 5
+var MAX_PROCESSES = 3
 var MAX_INTERFACES = 4
 var MAX_BREACHED = 6
 var MAX_FROZEN = 16

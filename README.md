@@ -2,6 +2,8 @@
 
 Native [Omarchy](https://omarchy.org/) shell (`omarchy-shell`) bar widget and slide-out panel for **[ASTRA 2.0](https://github.com/jarohull-ai/ASTRA-2.0)**.
 
+![ASTRA 2.0 Omarchy shell plugin preview](preview.png)
+
 Connects directly to the local `astrad` user daemon over `$XDG_RUNTIME_DIR/astra.sock` (`NDJSON`, mode `0600`) using Quickshell's native `Socket` API — zero background polling subprocesses, live 1 Hz updates, full keyboard navigation, and live EN/PL localization.
 
 ## Features
@@ -32,6 +34,14 @@ omarchy plugin add https://github.com/jarohull-ai/omarchy-astra-plugin.git --ena
 ```
 
 Or install via the Omarchy menu: **Setup → Plugins → Add Plugin**.
+
+## Removal
+
+```bash
+omarchy plugin remove jarohull.astra
+```
+
+Or remove via the Omarchy menu: **Setup → Plugins → Remove Plugin**. Removing the plugin leaves your ASTRA 2.0 daemon (`astrad`) and configuration untouched.
 
 ## Settings
 
