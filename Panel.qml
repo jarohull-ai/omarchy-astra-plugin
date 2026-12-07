@@ -133,10 +133,11 @@ Panel {
   }
 
   function inMiddleOfBar() {
-    if (!bar) return false
-    var pos = button.mapToItem(bar, button.width / 2, button.height / 2)
-    var span = vertical ? bar.height : bar.width
-    var middle = vertical ? pos.y : pos.x
+    var window = root.QsWindow.window
+    if (!window) return false
+    var at = root.mapToItem(null, root.width / 2, root.height / 2)
+    var span = root.vertical ? window.height : window.width
+    var middle = root.vertical ? at.y : at.x
     return span > 0 && middle > span / 3 && middle < span * 2 / 3
   }
 
@@ -202,6 +203,18 @@ Panel {
     function toggle(): void { root.togglePanel() }
     function launch(): string { service.launchAstra2(); return "ok" }
     function verifyChain(): string { service.verifyChain(); return "ok" }
+    function status(): string {
+      return JSON.stringify({
+        connected: service.connected,
+        available: root.isOnline,
+        guardState: root.guardState,
+        barText: root.barMetricsText,
+        cpuPct: root.isOnline ? Math.round(root.snap.system.cpuPct) : null,
+        ramPct: root.isOnline ? Math.round(root.snap.system.ramPct) : null,
+        vramPct: (root.isOnline && root.snap.system.vramAvailable) ? Math.round(root.snap.system.vramPct) : null,
+        paradoxState: root.isOnline ? root.snap.paradox.state : "offline"
+      })
+    }
   }
 
   // ---- Bar Widget -----------------------------------------------------------

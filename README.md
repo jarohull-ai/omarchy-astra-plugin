@@ -57,7 +57,7 @@ Toggle the panel from a Hyprland binding or terminal:
 omarchy-shell jarohull.astra toggle
 ```
 
-Available IPC methods: `open`, `close`, `show`, `hide`, `toggle`, `launch`, `verifyChain`.
+Available IPC methods: `open`, `close`, `show`, `hide`, `toggle`, `launch`, `verifyChain`, `status`.
 
 ## Security
 
