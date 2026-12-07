@@ -1,0 +1,103 @@
+{
+  "panel.title": "ASTRA 2.0",
+  "panel.meta.connected": "astrad aktywny · SEED-SAC %1",
+  "panel.meta.offline": "astrad offline",
+  "panel.openApp": "Otwórz ASTRA",
+  "panel.openAppHint": "Uruchom pełną konsolę ASTRA 2.0",
+  "panel.startDaemon": "Uruchom astrad",
+  "panel.reconnect": "Połącz ponownie",
+  "panel.offlineTitle": "Brak połączenia z daemonem",
+  "panel.offlineBody": "Uruchom usługę w tle ASTRA 2.0 (astrad), aby odbierać żywą telemetrię, stan SEED-SAC Guard i JFP Paradox.",
+
+  "section.telemetry": "Telemetria",
+  "section.guard": "SEED-SAC Guard",
+  "section.paradox": "JFP Paradox",
+
+  "metric.cpu": "CPU",
+  "metric.cpuDetail": {
+    "one": "%1 rdzeń",
+    "few": "%1 rdzenie",
+    "many": "%1 rdzeni",
+    "other": "%1 rdzeni"
+  },
+  "metric.ram": "RAM",
+  "metric.ramDetail": "%1 / %2 GiB",
+  "metric.gpu": "GPU",
+  "metric.vramDetail": "%1 / %2 GiB VRAM",
+  "metric.gpuUnavailable": "Niedostępne",
+  "metric.thermal": "Temperatura",
+  "metric.disk": "Dysk",
+  "metric.diskDetail": "%1 GiB wolne · %2 MiB/s",
+  "metric.diskDetailNoIo": "%1 GiB wolne",
+  "metric.network": "Sieć",
+  "metric.networkDetail": "↑ %1 MiB/s",
+  "metric.networkOffline": "Brak aktywnego łącza",
+
+  "guard.state.green": "GREEN",
+  "guard.state.yellow": "YELLOW",
+  "guard.state.red": "RED",
+  "guard.autoFreeze": "Auto-Freeze",
+  "guard.autoFreezeHint": "Automatyczny SIGSTOP dla procesów w stanie RED",
+  "guard.thawAll": "Odmroź wszystkie",
+  "guard.frozenCount": {
+    "one": "%1 zamrożony",
+    "few": "%1 zamrożone",
+    "many": "%1 zamrożonych",
+    "other": "%1 zamrożonych"
+  },
+  "guard.pendingCount": {
+    "one": "%1 oczekująca",
+    "few": "%1 oczekujące",
+    "many": "%1 oczekujących",
+    "other": "%1 oczekujących"
+  },
+  "guard.topProcesses": "Najcięższe procesy",
+  "guard.immune": "chroniony",
+  "guard.frozenTag": "zamrożony",
+  "guard.confirm": "Zatwierdź",
+  "guard.cancel": "Anuluj",
+
+  "paradox.healthy": "Zdrowe",
+  "paradox.degraded": "Obniżone",
+  "paradox.warning": "Ostrzeżenie",
+  "paradox.critical": "Krytyczne",
+  "paradox.target": "Cel %1 · %2",
+  "paradox.latency": "ICMP %1 ms · TCP %2 ms",
+  "paradox.lossJitter": "Strata %1% · Jitter %2 ms",
+  "paradox.verifyChain": "Weryfikuj łańcuch",
+  "paradox.verifying": "Weryfikacja…",
+  "paradox.entries": {
+    "one": "%1 wpis dowodowy",
+    "few": "%1 wpisy dowodowe",
+    "many": "%1 wpisów dowodowych",
+    "other": "%1 wpisów dowodowych"
+  },
+  "paradox.chainOk": "Łańcuch OK (%1)",
+  "paradox.chainBad": "Błąd łańcucha",
+  "paradox.dryRun": "dry-run",
+  "paradox.armed": "uzbrojony",
+
+  "tooltip.offline": "ASTRA 2.0 · astrad offline (kliknij, aby otworzyć panel)",
+  "tooltip.online": "ASTRA 2.0 · %1 · CPU %2% · RAM %3%",
+
+  "notice.autoFreezeOn": "Auto-Freeze włączony (SIGSTOP przy stanie RED).",
+  "notice.autoFreezeOff": "Auto-Freeze wyłączony (bezpieczny tryb podglądu).",
+  "notice.thawed": {
+    "one": "Wznowiono %1 zamrożony proces.",
+    "few": "Wznowiono %1 zamrożone procesy.",
+    "many": "Wznowiono %1 zamrożonych procesów.",
+    "other": "Wznowiono %1 zamrożonych procesów."
+  },
+  "notice.chainValid": {
+    "one": "Łańcuch SHA-256 zweryfikowany (%1 wpis).",
+    "few": "Łańcuch SHA-256 zweryfikowany (%1 wpisy).",
+    "many": "Łańcuch SHA-256 zweryfikowany (%1 wpisów).",
+    "other": "Łańcuch SHA-256 zweryfikowany (%1 wpisów)."
+  },
+  "notice.chainInvalid": "Błąd łańcucha dowodowego: %1",
+  "notice.actionConfirmed": "Akcja zatwierdzona: %1",
+  "notice.daemonStarted": "Uruchomiono usługę astrad.",
+  "notice.daemonStartFailed": "Nie udało się uruchomić astrad.service.",
+  "notice.notConnected": "Brak połączenia z daemonem astrad.",
+  "notice.error": "Błąd daemona: %1"
+}

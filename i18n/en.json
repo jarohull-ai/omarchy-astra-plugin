@@ -1,0 +1,91 @@
+{
+  "panel.title": "ASTRA 2.0",
+  "panel.meta.connected": "astrad live · SEED-SAC %1",
+  "panel.meta.offline": "astrad offline",
+  "panel.openApp": "Open ASTRA",
+  "panel.openAppHint": "Launch the full ASTRA 2.0 glass console",
+  "panel.startDaemon": "Start astrad",
+  "panel.reconnect": "Reconnect",
+  "panel.offlineTitle": "Daemon not connected",
+  "panel.offlineBody": "Start the ASTRA 2.0 background daemon (astrad) to stream live telemetry, SEED-SAC Guard, and JFP Paradox status.",
+
+  "section.telemetry": "Telemetry",
+  "section.guard": "SEED-SAC Guard",
+  "section.paradox": "JFP Paradox",
+
+  "metric.cpu": "CPU",
+  "metric.cpuDetail": {
+    "one": "%1 core",
+    "other": "%1 cores"
+  },
+  "metric.ram": "RAM",
+  "metric.ramDetail": "%1 / %2 GiB",
+  "metric.gpu": "GPU",
+  "metric.vramDetail": "%1 / %2 GiB VRAM",
+  "metric.gpuUnavailable": "Unavailable",
+  "metric.thermal": "Thermals",
+  "metric.disk": "Storage",
+  "metric.diskDetail": "%1 GiB free · %2 MiB/s",
+  "metric.diskDetailNoIo": "%1 GiB free",
+  "metric.network": "Network",
+  "metric.networkDetail": "↑ %1 MiB/s",
+  "metric.networkOffline": "No active link",
+
+  "guard.state.green": "GREEN",
+  "guard.state.yellow": "YELLOW",
+  "guard.state.red": "RED",
+  "guard.autoFreeze": "Auto-Freeze",
+  "guard.autoFreezeHint": "Automatically SIGSTOP runaway processes on RED",
+  "guard.thawAll": "Thaw All",
+  "guard.frozenCount": {
+    "one": "%1 frozen",
+    "other": "%1 frozen"
+  },
+  "guard.pendingCount": {
+    "one": "%1 pending",
+    "other": "%1 pending"
+  },
+  "guard.topProcesses": "Top processes",
+  "guard.immune": "immune",
+  "guard.frozenTag": "frozen",
+  "guard.confirm": "Confirm",
+  "guard.cancel": "Cancel",
+
+  "paradox.healthy": "Healthy",
+  "paradox.degraded": "Degraded",
+  "paradox.warning": "Warning",
+  "paradox.critical": "Critical",
+  "paradox.target": "Target %1 · %2",
+  "paradox.latency": "ICMP %1 ms · TCP %2 ms",
+  "paradox.lossJitter": "Loss %1% · Jitter %2 ms",
+  "paradox.verifyChain": "Verify Chain",
+  "paradox.verifying": "Verifying…",
+  "paradox.entries": {
+    "one": "%1 proof entry",
+    "other": "%1 proof entries"
+  },
+  "paradox.chainOk": "Chain OK (%1)",
+  "paradox.chainBad": "Chain error",
+  "paradox.dryRun": "dry-run",
+  "paradox.armed": "armed",
+
+  "tooltip.offline": "ASTRA 2.0 · astrad offline (click to open panel)",
+  "tooltip.online": "ASTRA 2.0 · %1 · CPU %2% · RAM %3%",
+
+  "notice.autoFreezeOn": "Auto-Freeze enabled (SIGSTOP on RED).",
+  "notice.autoFreezeOff": "Auto-Freeze disabled (safe observe mode).",
+  "notice.thawed": {
+    "one": "Resumed %1 frozen process.",
+    "other": "Resumed %1 frozen processes."
+  },
+  "notice.chainValid": {
+    "one": "SHA-256 proof chain verified (%1 entry).",
+    "other": "SHA-256 proof chain verified (%1 entries)."
+  },
+  "notice.chainInvalid": "Proof chain error: %1",
+  "notice.actionConfirmed": "Action confirmed: %1",
+  "notice.daemonStarted": "Started astrad user daemon.",
+  "notice.daemonStartFailed": "Could not start astrad.service.",
+  "notice.notConnected": "Not connected to astrad daemon.",
+  "notice.error": "Daemon error: %1"
+}

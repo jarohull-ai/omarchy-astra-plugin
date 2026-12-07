@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 1,
+  "id": "jarohull.astra",
+  "name": "ASTRA 2.0",
+  "version": "1.0.0",
+  "author": "jarohull-ai",
+  "license": "MIT",
+  "description": "Live system telemetry, SEED-SAC workload guard, and JFP Paradox network governance from the ASTRA 2.0 daemon (astrad) in the Omarchy bar.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "ASTRA 2.0",
+    "description": "Compact CPU/RAM/VRAM telemetry and SEED-SAC Guard status on the bar, with a native panel for full metrics, Auto-Freeze, Thaw All, JFP Paradox chain verification, and launching astra2.",
+    "category": "System",
+    "aliases": [
+      "astra",
+      "astra2",
+      "telemetry",
+      "guard"
+    ],
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "showMetrics": true,
+      "showVram": true,
+      "compactBar": false
+    },
+    "schema": [
+      {
+        "key": "showMetrics",
+        "type": "boolean",
+        "label": "Show metrics on bar",
+        "defaultValue": true,
+        "description": "Display live CPU, RAM, and optional VRAM figures beside the SEED-SAC status badge."
+      },
+      {
+        "key": "showVram",
+        "type": "boolean",
+        "label": "Include VRAM on bar",
+        "defaultValue": true,
+        "description": "Include GPU VRAM percentage on the bar when a GPU is reported by astrad."
+      },
+      {
+        "key": "compactBar",
+        "type": "boolean",
+        "label": "Compact bar readout",
+        "defaultValue": false,
+        "description": "Use shorter labels on the bar (numbers only instead of CPU/RAM/VRAM prefixes)."
+      }
+    ]
+  }
+}
